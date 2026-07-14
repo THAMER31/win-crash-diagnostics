@@ -25,6 +25,8 @@ public:
     explicit SehHandler(ExceptionCallback cb);
     ~SehHandler();
 
+    void install();
+
     // Non-copyable, non-movable. The filter references this instance.
     SehHandler(const SehHandler&) = delete;
     SehHandler& operator=(const SehHandler&) = delete;

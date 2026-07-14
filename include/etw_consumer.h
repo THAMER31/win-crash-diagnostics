@@ -29,11 +29,11 @@ namespace KnownProvider {
 }
 
 struct EtwConsumerConfig {
-    std::wstring      session_name = L"wcd-diagnostic-session";
-    ULONG             buffer_size_kb  = 256;   // per-buffer size
-    ULONG             min_buffers     = 4;
-    ULONG             max_buffers     = 16;
-    std::vector<GUID> providers;
+    std::wstring      session_name   = L"wcd-diagnostic-session";
+    ULONG             buffer_size_kb = 256;
+    ULONG             min_buffers    = 4;
+    ULONG             max_buffers    = 16;
+    std::vector<GUID> providers      = {};
 };
 
 // Opens a real-time ETW session and consumes events on a background thread.
